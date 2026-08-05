@@ -1,0 +1,63 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+authors:
+  - family-names: Römer
+    given-names: Johann
+    affiliation: "MOR Research Collective"
+title: "implosive-backreaction-utac"
+version: "1.0.0"
+date-released: "2026-08-05"
+url: "https://github.com/GenesisAeon/implosive-backreaction-utac"
+repository-code: "https://github.com/GenesisAeon/implosive-backreaction-utac"
+license: MIT
+abstract: "Cosmological backreaction (Buchert 2000, Raesaenen 2004, Israel & Stewart 1979) as a falsifiable mechanism for late-time acceleration without fundamental dark energy -- distinct from implosive-genesis (P73) and implosive-origin-utac (P33). GenesisAeon P98."
+keywords:
+  - GenesisAeon
+  - P98
+  - cosmology
+  - backreaction
+  - dark-energy
+  - open-science
+references:
+  - type: article
+    title: "On average properties of inhomogeneous fluids in general relativity I: dust cosmologies"
+    authors:
+      - name: "Buchert, T."
+    year: 2000
+    journal: "General Relativity and Gravitation"
+    volume: 32
+    start: 105
+    end: 125
+  - type: article
+    title: "Dark energy from backreaction"
+    authors:
+      - name: "Raesaenen, S."
+    year: 2004
+    journal: "Journal of Cosmology and Astroparticle Physics"
+    volume: 2004
+  - type: article
+    title: "Exact Solution to the Averaging Problem in Cosmology"
+    authors:
+      - name: "Wiltshire, D.L."
+    year: 2007
+    journal: "Physical Review Letters"
+    volume: 99
+  - type: article
+    title: "Newtonian and relativistic cosmologies"
+    authors:
+      - name: "Green, S.R."
+      - name: "Wald, R.M."
+    year: 2011
+    journal: "Physical Review D"
+    volume: 83
+  - type: article
+    title: "Transient relativistic thermodynamics and kinetic theory"
+    authors:
+      - name: "Israel, W."
+      - name: "Stewart, J.M."
+    year: 1979
+    journal: "Annals of Physics"
+    volume: 118
+    start: 341
+    end: 372

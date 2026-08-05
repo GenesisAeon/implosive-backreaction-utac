@@ -1,0 +1,34 @@
+[project]
+name = "implosive-backreaction-utac"
+version = "0.1.0"
+description = "Cosmological backreaction (Buchert averaging, viscous cosmology) as a testable, falsifiable mechanism for late-time acceleration without fundamental dark energy"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Römer, Johann" }]
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["ruff>=0.6.0", "mypy>=1.10.0", "pytest>=8.0.0", "pytest-cov>=5.0.0", "pre-commit>=3.7.0"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/implosive_backreaction_utac"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "B", "I", "W", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--cov=implosive_backreaction_utac --cov-report=term-missing -v"

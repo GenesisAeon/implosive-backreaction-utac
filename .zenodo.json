@@ -1,0 +1,27 @@
+{
+  "title": "implosive-backreaction-utac — P98: Cosmological backreaction as a falsifiable dark-energy alternative",
+  "description": "<p>Real cosmological backreaction (Buchert 2000, Raesaenen 2004, Wiltshire 2007, Israel &amp; Stewart 1979) as a testable, falsifiable mechanism for late-time acceleration without a fundamental dark-energy component. Includes an honest No-Go for the naive reading of the hypothesis and Green &amp; Wald's (2011) counter-position. Distinct from implosive-genesis (P73, consciousness/spacetime emergence) and implosive-origin-utac (P33, pre-inflationary dark matter). See DISCLAIMER.md. Part of the <strong>GenesisAeon</strong> ecosystem (P98, domain: cosmology).</p>",
+  "creators": [
+    {
+      "name": "Römer, Johann",
+      "affiliation": "Independent Researcher / MOR Research Collective"
+    }
+  ],
+  "license": "MIT",
+  "upload_type": "software",
+  "access_right": "open",
+  "version": "1.0.0",
+  "keywords": [
+    "GenesisAeon",
+    "P98",
+    "cosmology",
+    "backreaction",
+    "dark-energy",
+    "open-science"
+  ],
+  "communities": [
+    {
+      "identifier": "genesisaeon"
+    }
+  ]
+}
