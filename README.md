@@ -4,6 +4,7 @@
 [![CI](https://github.com/GenesisAeon/implosive-backreaction-utac/actions/workflows/ci.yml/badge.svg)](https://github.com/GenesisAeon/implosive-backreaction-utac/actions/workflows/ci.yml)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)](https://www.python.org)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21821789.svg)](https://doi.org/10.5281/zenodo.21821789)
 
 GenesisAeon Package 98 — cosmological backreaction as a falsifiable
 mechanism for late-time acceleration without fundamental dark energy.
